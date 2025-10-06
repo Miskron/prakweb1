@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Miskron Aljahidin - Portofolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html" class="active">Beranda</a></li>
+      <li><a href="about.html">Tentang</a></li>
+      <li><a href="contact.html">Kontak</a></li>
+    </ul>
+  </nav>
+  <header>
+    <h1>Selamat Datang di Portofolio</h1>
+    <h2>Miskron Aljahidin</h2>
+    <p id="greeting"></p>
+  </header>
+  <section>
+    <h3>Proyek Terbaru</h3>
+    <div class="projects">
+      <div class="project-card" onclick="showProject('Website Pribadi')">
+        <h4>Website Pribadi</h4>
+        <p>Website sederhana untuk memperkenalkan diri.</p>
+      </div>
+      <div class="project-card" onclick="showProject('Aplikasi Tugas')">
+        <h4>Aplikasi Tugas</h4>
+        <p>Aplikasi untuk mengelola tugas harian.</p>
+      </div>
+    </div>
+    <div id="project-detail" class="hidden"></div>
+  </section>
+  <footer>
+    &copy; 2024 Miskron Aljahidin
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
